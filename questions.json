@@ -1,0 +1,212 @@
+{
+  "heading": "G4_Active and Passive Voice-II",
+  "topics": [
+    {
+      "heading": "Active and Passive Voice-II",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Change into passive voice:<br><b>Active:</b> They build houses.",
+    "options": [
+      { "text": "Houses are built by them." },
+      { "text": "Houses were built by them." },
+      { "text": "Houses are being built by them." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Change into passive voice:<br><b>Active:</b> The cat chased the mouse.",
+    "options": [
+      { "text": "The mouse is chased by the cat." },
+      { "text": "The mouse will be chased by the cat." },
+      { "text": "The mouse was chased by the cat." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Change into passive voice:<br><b>Active:</b> The students are singing a song.",
+    "options": [
+      { "text": "A song is sung by the students." },
+      { "text": "A song is being sung by the students." },
+      { "text": "A song was being sung by the students." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Change into passive voice:<br><b>Active:</b> The nurse was helping the patient.",
+    "options": [
+      { "text": "The patient is helped by the nurse." },
+      { "text": "The patient was being helped by the nurse." },
+      { "text": "The patient was helped by the nurse." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Change into passive voice:<br><b>Active:</b> He will write a poem.",
+    "options": [
+      { "text": "A poem will be written by him." },
+      { "text": "A poem was written by him." },
+      { "text": "A poem is written by him." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "<b>Active:</b> She helps her mother.<br><b>Passive:</b> Her mother ______ by her.",
+    "options": [
+      { "text": "was helped" },
+      { "text": "is helped" },
+      { "text": "is being helped" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "<b>Active:</b> We are building a house.<br><b>Passive:</b> A house ______ by us.",
+    "options": [
+      { "text": "is built" },
+      { "text": "is being built" },
+      { "text": "was built" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "<b>Active:</b> The police caught the thief.<br><b>Passive:</b> The thief ______ by the police.",
+    "options": [
+      { "text": "will be caught" },
+      { "text": "is caught" },
+      { "text": "was caught" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "<b>Active:</b> The wind is blowing the leaves.<br><b>Passive:</b> The leaves ______ by the wind.",
+    "options": [
+      { "text": "are blown" },
+      { "text": "were being blown" },
+      { "text": "are being blown" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "<b>Active:</b> He will fix the chair.<br><b>Passive:</b> The chair ______ by him.",
+    "options": [
+      { "text": "was fixed" },
+      { "text": "will be fixed" },
+      { "text": "is fixed" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "<b>Active:</b> She paints the wall.<br><b>Passive:</b> The wall ______ by her.",
+    "options": [
+      { "text": "is painted" },
+      { "text": "was painted" },
+      { "text": "is being painted" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "<b>Active:</b> They broke the window.<br><b>Passive:</b> The window ______ by them.",
+    "options": [
+      { "text": "is broken" },
+      { "text": "will be broken" },
+      { "text": "was broken" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "<b>Active:</b> We are baking cookies.\nPassive: Cookies ______ by us.",
+    "options": [
+      { "text": "were being baked" },
+      { "text": "are being baked" },
+      { "text": "are baked" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "<b>Active:</b> He will post the letter.<br><b>Passive:</b> The letter ______ by him.",
+    "options": [
+      { "text": "will be posted" },
+      { "text": "was posted" },
+      { "text": "is posted" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "<b>Active:</b> The cat eats fish.<br><b>Passive:</b> Fish ______ by the cat.",
+    "options": [
+      { "text": "is eaten" },
+      { "text": "was eaten" },
+      { "text": "is being eaten" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "<b>Active:</b> The workers built the bridge.<br><b>Passive:</b> The bridge ______ by the workers.",
+    "options": [
+      { "text": "is built" },
+      { "text": "was built" },
+      { "text": "will be built" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "<b>Active:</b> She is washing the clothes.<br><b>Passive:</b> The clothes ______ by her.",
+    "options": [
+      { "text": "are being washed" },
+      { "text": "are washed" },
+      { "text": "were being washed" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "What does the word “patience” mean?",
+    "options": [
+      { "text": "Getting angry quickly" },
+      { "text": "Staying calm while waiting" },
+      { "text": "Speaking all the time" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which sentence correctly uses the word “rustled”?",
+    "options": [
+      { "text": "The teacher rustled on the board." },
+      { "text": "The leaves rustled gently in the quiet air." },
+      { "text": "The children rustled loudly in the garden." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Which word is a synonym for “slow”?",
+    "options": [
+      { "text": "Gradual" },
+      { "text": "Rapid" },
+      { "text": "Speedy" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
